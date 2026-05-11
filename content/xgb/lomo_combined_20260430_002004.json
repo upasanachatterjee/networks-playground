@@ -1,0 +1,16 @@
+{
+  "any_hit": {
+    "total_rows": 18370,
+    "discounted_rows": 4,
+    "scorable_rows": 18366,
+    "any_hit_rate": 0.6993901775019057
+  },
+  "f1": {
+    "total_rows": 18370,
+    "discounted_rows": 4,
+    "scorable_rows": 18366,
+    "precision": 0.39045533595506515,
+    "recall": 0.3798592617403421,
+    "f1": 0.35739022774094853
+  }
+}
